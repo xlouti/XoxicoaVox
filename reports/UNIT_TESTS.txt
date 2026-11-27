@@ -7,5 +7,5 @@ PASS  mono in / mono out works
 PASS  block sizes 1, 7, 64, 333, 2048
 PASS  project save / load keeps knobs, step pattern (IIIuIIIIIIIIIIII), style, wild and preset name
 PASS  reported latency: 0 samples
-PASS  CPU on the build box: solo 0.78 % of one core, 6-singer choir 2.68 % (expect roughly 3-4x on a 2015 i5)
+PASS  CPU on the build box: solo 0.76 % of one core, 6-singer choir 2.62 % (expect roughly 3-4x on a 2015 i5)
 10 passed, 0 failed

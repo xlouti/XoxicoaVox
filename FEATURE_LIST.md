@@ -79,8 +79,9 @@ Robot Vowels 1/32, Breath Pad, 808 Sing, Stutter Syllables, Soft Hum (Mmm), Plug
   vowel filters. Vox has no granular or spectral (FFT) processing, no reverb, delay, distortion stage or EQ.
 
 ## Look and size
-- Warm ember black with **orange (FF8A3D)**, **peach (FFC2A1)** and **hot pink (FF5C8A)** accents, cream text.
-  Different from Shaper (black / lime), Air (pale sky / lavender), Rage (black / red), Cube (black / violet) and Glass (teal / cyan).
+- Plum black with **hot pink (FF4F93)**, **peach (FFC2A1)** and **soft lilac (C9A2FF)** accents, cream text.
+  Different from Shaper (black / lime), Air (pale sky / lavender), Rage (black / red), Cube (black / violet),
+  Glass (teal / cyan) and the new granular plugin (amber / coral).
 - The window is **900 x 560**, so it fits your 800 px screen with room for FL's title bar.
 
 ## Automation and saving

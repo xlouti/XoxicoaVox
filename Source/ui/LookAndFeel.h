@@ -1,5 +1,5 @@
 #pragma once
-// Xoxicoa Vox look: warm ember black with orange (FF8A3D), peach (FFC2A1) and hot pink (FF5C8A),
+// Xoxicoa Vox look: plum black with hot pink (FF4F93), peach (FFC2A1) and soft lilac (C9A2FF),
 // cream text. Flat panels, thin strokes.
 // Also home of XfxKnob, the responsive rotary used everywhere.
 #include <juce_gui_basics/juce_gui_basics.h>
@@ -8,22 +8,22 @@ namespace xvx::ui
 {
 namespace Colours
 {
-    const juce::Colour bg      { 0xff120a08 };   // warm black (ember)
-    const juce::Colour panel   { 0xff1a100d };
-    const juce::Colour panelOn { 0xff231612 };
-    const juce::Colour well    { 0xff241814 };   // knob body, combo body
-    const juce::Colour edge    { 0xff3a2820 };   // hairlines
-    const juce::Colour edgeHi  { 0xff6a4636 };
-    const juce::Colour track   { 0xff3a2a22 };   // knob track
-    const juce::Colour dim     { 0xffa08a80 };   // secondary text
-    const juce::Colour mid     { 0xffd9c2b6 };
-    const juce::Colour text    { 0xfffff1e8 };   // cream
+    const juce::Colour bg      { 0xff130a0e };   // plum black
+    const juce::Colour panel   { 0xff1b1015 };
+    const juce::Colour panelOn { 0xff25151c };
+    const juce::Colour well    { 0xff26171e };   // knob body, combo body
+    const juce::Colour edge    { 0xff3d2632 };   // hairlines
+    const juce::Colour edgeHi  { 0xff6e4258 };
+    const juce::Colour track   { 0xff3b2631 };   // knob track
+    const juce::Colour dim     { 0xffa48a96 };   // secondary text
+    const juce::Colour mid     { 0xffddc3cd };
+    const juce::Colour text    { 0xfffff0f3 };   // cream
     const juce::Colour white   { 0xffffffff };
-    const juce::Colour accent  { 0xffff8a3d };   // warm orange
-    const juce::Colour accentDim { 0xff9c4a1c };
+    const juce::Colour accent  { 0xffff4f93 };   // hot pink
+    const juce::Colour accentDim { 0xff8f2452 };
     const juce::Colour peach   { 0xffffc2a1 };   // peach highlight
-    const juce::Colour pink    { 0xffff5c8a };   // hot pink second voice colour
-    const juce::Colour onAccent { 0xff1a0d08 };  // text drawn on orange
+    const juce::Colour pink    { 0xffc9a2ff };   // soft lilac (ghost singers)
+    const juce::Colour onAccent { 0xff1a0710 };  // text drawn on pink
 }
 
 inline juce::Font uiFont (float size, bool bold = false)
@@ -155,7 +155,7 @@ public:
         g.drawFittedText (b.getButtonText(), b.getLocalBounds().reduced (4, 0), juce::Justification::centred, 1);
     }
 
-    // horizontal bar slider (Wild): orange fill on a dark track
+    // horizontal bar slider (Wild): pink fill on a dark track
     void drawLinearSlider (juce::Graphics& g, int x, int y, int w, int h, float pos, float, float,
                            juce::Slider::SliderStyle, juce::Slider& s) override
     {
@@ -277,7 +277,7 @@ public:
         return l;
     }
 
-    // value bubble (hover + drag): orange chip, white text
+    // value bubble (hover + drag): pink chip, white text
     void drawBubble (juce::Graphics& g, juce::BubbleComponent&, const juce::Point<float>&, const juce::Rectangle<float>& body) override
     {
         g.setColour (Colours::accent);
