@@ -1,0 +1,5 @@
+Xoxicoa Vox test summary (2026-11-26 19:34 EST)
+unit tests:  10 passed, 0 failed
+UI tests:    12 passed, 0 failed
+knob test:   19 passed, 0 failed
+deployment target: 10.15 (CMakeLists.txt + CI check)

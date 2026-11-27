@@ -1,0 +1,23 @@
+Xoxicoa Vox knob audibility (A/B render at 48 kHz, 2 bars; difference = level of (A - B) relative to A)
+band change = average change of the short-time spectrum in 24 bands (ignores phase / timing)
+pass = difference above -20 dB and band change above 1 dB (width: judged by the side level instead)
+PASS  vowel      A vs I                             diff    2.3 dB | band change 12.6 dB | level -19.3 -> -22.7 dBFS | brightness   972 ->  1359 Hz | side -25.5 -> -29.4 dB
+PASS  size       giant vs small                     diff    3.9 dB | band change  8.3 dB | level -19.9 -> -19.6 dBFS | brightness   786 ->  1368 Hz | side -27.5 -> -25.1 dB
+PASS  reso       soft vs sharp                      diff   -2.7 dB | band change  5.5 dB | level -20.0 -> -19.0 dBFS | brightness  1022 ->   993 Hz | side -27.0 -> -24.2 dB
+PASS  buzz       bells: no buzz vs full buzz        diff   -6.9 dB | band change  8.4 dB | level -20.0 -> -19.5 dBFS | brightness  1020 ->  1069 Hz | side -27.2 -> -26.7 dB
+PASS  breath     dry vs whisper                     diff   -4.7 dB | band change 16.5 dB | level -19.3 -> -19.7 dBFS | brightness   969 ->  1394 Hz | side -25.5 -> -25.7 dB
+PASS  voices     solo vs 5 singers                  diff    0.5 dB | band change  5.5 dB | level -19.6 -> -19.2 dBFS | brightness  1066 ->   954 Hz | side -28.6 -> -26.3 dB
+PASS  drift      3 singers tight vs loose           diff    1.9 dB | band change  5.5 dB | level -19.5 -> -19.2 dBFS | brightness   886 ->   872 Hz | side -25.2 -> -25.9 dB
+PASS  vibrato    no vibrato vs full                 diff    1.7 dB | band change  2.8 dB | level -19.4 -> -19.1 dBFS | brightness   969 ->   962 Hz | side -25.7 -> -25.2 dB
+PASS  width      3 singers mono vs wide             diff    1.0 dB | band change  2.4 dB | level -20.3 -> -17.6 dBFS | brightness   966 ->   927 Hz | side -240.0 -> -20.4 dB
+PASS  seqOn      fixed vowel vs pattern             diff    1.4 dB | band change  8.4 dB | level -19.3 -> -20.3 dBFS | brightness   972 ->   894 Hz | side -25.5 -> -25.8 dB
+PASS  rate       1/8 vs 1/16                        diff    1.2 dB | band change  8.7 dB | level -21.6 -> -22.3 dBFS | brightness   899 ->   732 Hz | side -26.8 -> -30.3 dB
+PASS  length     4 vs 16 steps                      diff    1.1 dB | band change  4.8 dB | level -22.6 -> -22.7 dBFS | brightness   911 ->   788 Hz | side -28.7 -> -28.9 dB
+PASS  glide      hard vowel steps vs slides         diff    3.6 dB | band change  5.0 dB | level -20.2 -> -19.9 dBFS | brightness   896 ->   810 Hz | side -24.9 -> -26.9 dB
+PASS  chop       no chop vs full chop               diff   -4.8 dB | band change 25.9 dB | level -20.1 -> -22.1 dBFS | brightness   897 ->   901 Hz | side -25.6 -> -27.2 dB
+PASS  syllable   short vs long syllables            diff    6.5 dB | band change 32.4 dB | level -27.9 -> -20.4 dBFS | brightness   928 ->   867 Hz | side -34.3 -> -25.9 dB
+PASS  consonant  no consonant vs ya / t             diff   -1.6 dB | band change  2.9 dB | level -20.3 -> -20.3 dBFS | brightness   894 ->   888 Hz | side -25.8 -> -26.8 dB
+PASS  mix        dry vs wet                         diff    1.5 dB | band change 15.1 dB | level -15.8 -> -21.6 dBFS | brightness  1382 ->   899 Hz | side -17.6 -> -26.8 dB
+PASS  out        -12 dB vs 0 dB                     diff    9.5 dB | band change 12.0 dB | level -33.6 -> -21.6 dBFS | brightness   899 ->   899 Hz | side -38.8 -> -26.8 dB
+PASS  wild       GENERATE spread wild 0 vs 1          mean knob spread 0.074 -> 0.167, rest steps 284 -> 794
+19 passed, 0 failed

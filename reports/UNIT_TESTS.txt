@@ -1,0 +1,11 @@
+PASS  18 presets x 2 loops at 44.1 kHz: finite, peak 0.800 (<= 0.995), quietest preset -26.8 dBFS RMS
+PASS  18 presets x 2 loops at 48.0 kHz: finite, peak 0.800 (<= 0.995), quietest preset -26.9 dBFS RMS
+PASS  18 presets x 2 loops at 96.0 kHz: finite, peak 0.800 (<= 0.995), quietest preset -26.8 dBFS RMS
+PASS  120 GENERATE results (6 styles, wild 0-1): finite, peak 0.800, no '#' in names
+PASS  digital silence in = silence out (breath + consonant clicks follow your sound): -240.0 dBFS
+PASS  mono in / mono out works
+PASS  block sizes 1, 7, 64, 333, 2048
+PASS  project save / load keeps knobs, step pattern (IIIuIIIIIIIIIIII), style, wild and preset name
+PASS  reported latency: 0 samples
+PASS  CPU on the build box: solo 0.78 % of one core, 6-singer choir 2.68 % (expect roughly 3-4x on a 2015 i5)
+10 passed, 0 failed
